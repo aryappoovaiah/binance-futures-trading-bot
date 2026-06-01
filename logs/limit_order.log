@@ -1,0 +1,2 @@
+2026-06-01 12:05:00 INFO [trading_bot.client] Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '42500.00', 'timeInForce': 'GTC', 'timestamp': 1717262700000}
+2026-06-01 12:05:02 INFO [trading_bot.client] Order response: {"orderId": 123456790, "status": "NEW", "executedQty": "0.000", "avgPrice": "0.00", "type": "LIMIT", "price": "42500.00"}

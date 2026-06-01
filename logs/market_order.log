@@ -1,0 +1,2 @@
+2026-06-01 12:00:00 INFO [trading_bot.client] Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1717262400000}
+2026-06-01 12:00:01 INFO [trading_bot.client] Order response: {"orderId": 123456789, "status": "NEW", "executedQty": "0.001", "avgPrice": "42050.00", "type": "MARKET", "price": "0"}
